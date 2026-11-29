@@ -1,0 +1,1 @@
+[![Defense of suburban sprawl](https://github.com/blisschamp/Urbanism-Self-Research/blob/main/img/defenseOfSubsprawl.png?raw=true)](https://docs.google.com/presentation/d/1t1NhhprkGV7M21UqKv3ycwfw88sCIOGdH7Secx2nSnM/edit?usp=sharing)
