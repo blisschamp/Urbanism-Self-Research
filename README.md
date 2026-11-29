@@ -1,3 +1,5 @@
+# Please click image to be redirected to presentations.
+
 # An exploration of the sociological and religious justifications for the continuation of suburban sprawl in the United States.
 [![Defense of suburban sprawl](https://github.com/blisschamp/Urbanism-Self-Research/blob/main/img/defenseOfSubsprawl.png?raw=true)](https://docs.google.com/presentation/d/1pZ06qir97stKIxRB2UqsGQ7bahLCoz5qqoH-pKMsSs4/edit?usp=sharing)
 
